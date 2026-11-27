@@ -1,0 +1,27 @@
+# 2026 AX 경진대회 한국지역난방공사 이상사용 탐지 시스템
+# Python 3.13.9 기준
+# 마지막 실행 환경 검증: 2026-05-11
+
+# 데이터 처리
+pandas==2.3.3
+numpy==2.3.5
+pyarrow>=14.0          # parquet 읽기/쓰기
+
+# 통계·머신러닝
+scikit-learn>=1.4.0    # LinearRegression, IsolationForest
+scipy>=1.11.0          # Shapiro-Wilk 검정
+
+# 딥러닝 (Tier 2 LSTM-AE)
+torch>=2.0.0
+
+# 시계열 변화점 탐지 (Tier 2 PELT)
+ruptures==1.1.10
+
+# 시각화
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Jupyter 환경
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
